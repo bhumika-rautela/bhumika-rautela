@@ -1,129 +1,128 @@
-# Hi there, I'm Bhumika Rautela 👋
-
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=28&duration=3000&pause=1000&color=6C63FF&center=true&vCenter=true&width=600&lines=Computer+Science+Student;Full-Stack+Developer;Open-Source+Enthusiast;Always+Learning+Something+New+%F0%9F%9A%80" alt="Typing SVG"/>
+Bhumika Rautela
 
-</div>
+Information Technology Student · Full-Stack Developer · Open-Source Enthusiast
 
----
+<a href="https://readme-typing-svg.demolab.com">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=900&color=6C63FF&center=true&vCenter=true&width=650&lines=Building+useful+things+with+clean+code;Exploring+full-stack+systems+and+AI;Learning+in+public%2C+one+commit+at+a+time" alt="Typing introduction" />
+</a>
 
-## 🚀 About Me
-
-```yaml
-Name: Bhumika Rautela
-Role: Computer Science Student
-Location: India 🇮🇳
-Focus: Full-Stack Development & AI
-Currently Learning: React • Node.js • DSA • Machine Learning
-```
-
-I love building impactful applications, exploring new technologies, and contributing to open-source projects.
-
----
-
-## 🌐 Connect With Me
-
-<p align="center">
-  <a href="https://github.com/bhumika-rautela"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/></a>
-  <a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:YOUR_EMAIL@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<p>
+  <a href="https://github.com/bhumika-rautela"><img src="https://img.shields.io/github/followers/bhumika-rautela?label=Followers&style=flat-square&color=6C63FF" alt="GitHub followers" /></a>
+  <a href="https://github.com/bhumika-rautela?tab=repositories"><img src="https://img.shields.io/badge/Projects-View%20on%20GitHub-181717?style=flat-square&logo=github" alt="View projects" /></a>
+  <img src="https://komarev.com/ghpvc/?username=bhumika-rautela&label=Profile%20views&color=6C63FF&style=flat-square" alt="Profile views" />
 </p>
 
----
+</div>
 
-## 💻 Tech Stack
+<br />
+
+About
+
+I’m a Computer Science student from India who enjoys turning ideas into reliable, user-focused software. My current focus is full-stack development, problem solving, and applying machine learning to practical products.
+
+Building with React, Node.js, Express, and MongoDB
+
+Strengthening data structures, algorithms, and software design
+
+Exploring machine learning and AI-powered applications
+
+Open to collaborating on thoughtful open-source projects
+
+<br />
+
+Engineering toolkit
+
+<table>
+  <tr>
+    <td><strong>Languages</strong></td>
+    <td>Java · Python · JavaScript · C++</td>
+  </tr>
+  <tr>
+    <td><strong>Frontend</strong></td>
+    <td>React · HTML · CSS · Responsive UI</td>
+  </tr>
+  <tr>
+    <td><strong>Backend</strong></td>
+    <td>Node.js · Express · REST APIs</td>
+  </tr>
+  <tr>
+    <td><strong>Data & AI</strong></td>
+    <td>MongoDB · Machine Learning fundamentals</td>
+  </tr>
+  <tr>
+    <td><strong>Tools</strong></td>
+    <td>Git · GitHub · VS Code</td>
+  </tr>
+</table>
+
+<br />
+
+What I’m working toward
+
+01  Write maintainable code that is easy to understand and extend
+02  Build end-to-end products with thoughtful user experiences
+03  Improve every day through projects, DSA, and open source
+
+<br />
+
+GitHub activity
 
 <div align="center">
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=for-the-badge\&logo=javascript)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge\&logo=cplusplus)
+<a href="https://github.com/bhumika-rautela">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=bhumika-rautela&show_icons=true&hide_border=true&rank_icon=github&include_all_commits=true&theme=tokyonight&title_color=6C63FF&icon_color=6C63FF" alt="Bhumika's GitHub statistics" />
+</a>
+<a href="https://github.com/bhumika-rautela">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhumika-rautela&layout=compact&hide_border=true&langs_count=8&theme=tokyonight&title_color=6C63FF" alt="Bhumika's top languages" />
+</a>
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=nodedotjs)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge\&logo=express)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge\&logo=mongodb)
+<br />
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge\&logo=visualstudiocode)
+<a href="https://github.com/bhumika-rautela">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=bhumika-rautela&hide_border=true&theme=tokyonight&ring=6C63FF&fire=FF7A59&currStreakLabel=6C63FF" alt="Bhumika's GitHub streak" />
+</a>
+
+<br /><br />
+
+<a href="https://github.com/bhumika-rautela">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=bhumika-rautela&bg_color=1a1b27&color=ffffff&line=6C63FF&point=FF7A59&area=true&hide_border=true" alt="Bhumika's contribution graph" />
+</a>
 
 </div>
 
----
+<br />
 
-## 📊 GitHub Analytics
+Connect
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=bhumika-rautela&show_icons=true&theme=tokyonight&hide_border=true"/>
+<a href="https://github.com/bhumika-rautela"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
 
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com?user=bhumika-rautela&theme=tokyonight&hide_border=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhumika-rautela&layout=compact&theme=tokyonight&hide_border=true"/>
+<!-- Add your LinkedIn URL and email before publishing:
+<a href="https://www.linkedin.com/in/your-handle/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+-->
 
 </div>
 
----
-
-## 🏆 Achievements
+<br />
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=bhumika-rautela&theme=tokyonight&no-frame=true&row=1&column=6"/>
+Consistency beats intensity. Build something useful, learn from it, and keep going.
+
+<sub>Thanks for stopping by · Feel free to explore my repositories</sub>
 
 </div>
 
----
-
-## ✨ Featured Projects
-
-| Project        | Description                              |
-| -------------- | ---------------------------------------- |
-| 🚀 Project One | Short description of your best project   |
-| 🤖 AI Project  | ML/AI application solving a real problem |
-| 🌐 Portfolio   | Your personal portfolio website          |
-
----
-
-## 📈 Contribution Graph
+<!--
+Optional contribution snake animation:
+1. Add a GitHub Action that generates output/github-contribution-grid-snake.svg.
+2. Then uncomment the block below.
 
 <div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=bhumika-rautela&theme=tokyo-night&hide_border=true"/>
-
+  <img src="https://raw.githubusercontent.com/bhumika-rautela/bhumika-rautela/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake animation" />
 </div>
-
----
-
-## 🐍 Watch My Contributions Get Eaten
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/bhumika-rautela/bhumika-rautela/output/github-contribution-grid-snake-dark.svg" alt="Snake animation"/>
-
-</div>
-
-> You'll enable this animation using GitHub Actions after creating the README.
-
----
-
-## 💡 Quote I Live By
-
-<div align="center">
-
-> *"Consistency beats intensity. Build something every day."* ✨
-
-</div>
-
----
-
-<div align="center">
-
-### Thanks for visiting! ⭐
-
-<img src="https://komarev.com/ghpvc/?username=bhumika-rautela&label=Profile+Views&color=6C63FF&style=for-the-badge"/>
-
-</div>
+-->
